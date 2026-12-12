@@ -10,8 +10,8 @@ Cutoff date: December 31th, 2025
 
 * 38.1 million accessions assembled into unitigs, totalling 99.5% of the SRA by size (86.6 petabases of raw reads assembled into unitigs)
 * 37.3 million accessions assembled into contigs (specifically 37,377,661 which is around 92.3% of the SRA by size)
-* 4.19 petabytes of unitigs compressed (s3://logan-pub/u/), 8.49 petabases uncompressed
-* 623 terabytes of contigs compressed (s3://logan-pub/c/), 1.80 petabases uncompressed
+* 4.58 petabytes of unitigs compressed (s3://logan-pub/u/), 8.47 petabases uncompressed
+* 684 terabytes of contigs compressed (s3://logan-pub/c/), 1.71 petabases uncompressed
 
 ## Detailed statistics
 
